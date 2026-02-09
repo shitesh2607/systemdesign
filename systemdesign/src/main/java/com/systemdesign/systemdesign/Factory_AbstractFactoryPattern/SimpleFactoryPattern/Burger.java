@@ -6,3 +6,4 @@ public abstract class Burger {
         System.out.println("Preparing a basic burger with bun, patty and ketchup.");
     }
 }
+ 
