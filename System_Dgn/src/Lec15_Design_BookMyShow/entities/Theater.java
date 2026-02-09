@@ -1,0 +1,30 @@
+package Lec15_Design_BookMyShow.entities;
+
+import Lec15_Design_BookMyShow.enums.City;
+
+import java.util.List;
+
+public class Theater {
+    private final String name;
+    private final City city;
+    private final List<Screen> screens;
+    //    address, info, etc.
+
+    public Theater(String name, City city, List<Screen> screens) {
+        this.name = name;
+        this.city = city;
+        this.screens = screens;
+    }
+
+    public City getCity() {
+        return city;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public List<Screen> getScreens() {
+        return screens;
+    }
+}
