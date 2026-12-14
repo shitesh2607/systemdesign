@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="dfe02f59-68b5-4f41-badf-4a8bb9969538" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec11_Car_Rental_System/Product/Vehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec11_Car_Rental_System/Product/VehicleInventoryManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec11_Car_Rental_System/Product/VehicleStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec11_Car_Rental_System/Product/VehicleType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec12_Tic_Tac_Toe/Board/Board.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec12_Tic_Tac_Toe/GameStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec12_Tic_Tac_Toe/Pair.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec12_Tic_Tac_Toe/Piece_Object/PieceO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec12_Tic_Tac_Toe/Piece_Object/PieceType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec12_Tic_Tac_Toe/Piece_Object/PieceX.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec12_Tic_Tac_Toe/Piece_Object/PlayingPiece.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec12_Tic_Tac_Toe/PlayGame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec12_Tic_Tac_Toe/Player/Player.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec12_Tic_Tac_Toe/TicTacToeGame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec1_Solid_Principle/Single_Res_Princ/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec1_Solid_Principle/Single_Res_Princ/SRP_Followed.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec1_Solid_Principle/Single_Res_Princ/SRP_Violation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec3_Strategy_design_pattern/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec3_Strategy_design_pattern/Strategies/NormalDrive.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec3_Strategy_design_pattern/Strategies/OffRoadDrive.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec3_Strategy_design_pattern/Strategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec3_Strategy_design_pattern/Vehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec3_Strategy_design_pattern/Vehicles/NormalVehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec3_Strategy_design_pattern/Vehicles/OffRoadVehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec4_Factory_design_pattern/Circle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec4_Factory_design_pattern/Notification/EmailNotification.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec4_Factory_design_pattern/Notification/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec4_Factory_design_pattern/Notification/OrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec4_Factory_design_pattern/Notification/SmsNotification.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec4_Factory_design_pattern/Shape.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec4_Factory_design_pattern/Simple_Factory/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec4_Factory_design_pattern/Simple_Factory/Rectangle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec4_Factory_design_pattern/Simple_Factory/ShapeFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec4_Factory_design_pattern/Simple_Factory/ShapeType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec4_Factory_design_pattern/Square.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec5_Decorator_Pattern/BasePizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec5_Decorator_Pattern/PizzaShop.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec5_Decorator_Pattern/PizzaTypes/ChickenDominator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec5_Decorator_Pattern/PizzaTypes/Farmhouse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec5_Decorator_Pattern/PizzaTypes/PlainPizza.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec5_Decorator_Pattern/PizzaTypes/TandooriPaneerDelight.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec5_Decorator_Pattern/Topping/ExtraCheeseTopping.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec5_Decorator_Pattern/Topping/MushroomTopping.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec5_Decorator_Pattern/Topping/PepperoniTopping.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec5_Decorator_Pattern/Topping/ToppingDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec5_Decorator_Pattern/Topping/VeggiesTopping.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec7_Singleton_Design_Pattern/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../System_Dgn/src/Lec7_Singleton_Design_Pattern/Singleton.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/DecoratorDesignPattern/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/DecoratorDesignPattern/basePizza/BasePizza.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/DecoratorDesignPattern/basePizza/ChickenBase.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/DecoratorDesignPattern/basePizza/PlainBase.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/DecoratorDesignPattern/basePizza/TandooriChickenBase.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/DecoratorDesignPattern/basePizza/VegBase.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/DecoratorDesignPattern/toppings/CheeseTopping.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/DecoratorDesignPattern/toppings/JalapenoTopping.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/DecoratorDesignPattern/toppings/MushroomTopping.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/DecoratorDesignPattern/toppings/ToppingDecorator.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/Factory_AbstractFactoryPattern/SimpleFactoryPattern/Burger.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/Factory_AbstractFactoryPattern/SimpleFactoryPattern/BurgerFactory.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/Factory_AbstractFactoryPattern/SimpleFactoryPattern/ChickenBurger.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/Factory_AbstractFactoryPattern/SimpleFactoryPattern/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/Factory_AbstractFactoryPattern/SimpleFactoryPattern/PremiumBurger.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/Factory_AbstractFactoryPattern/SimpleFactoryPattern/ProteinBurger.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/ObserverPattern/WeatherStationApp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/ObserverPattern/observable/WeatherObservable.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/ObserverPattern/observable/WeatherStation.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/ObserverPattern/observer/CurrentConditionsDisplay.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/ObserverPattern/observer/ForecastDisplay.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/ObserverPattern/observer/WeatherObserver.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/ObserverPattern/readme.text" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/SystemdesignApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/problems/TicTacToe/Board.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/problems/TicTacToe/Game.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/problems/TicTacToe/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/problems/TicTacToe/PieceType.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/problems/TicTacToe/Player.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/problems/TicTacToe/PlayingPiece.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/problems/TicTacToe/PlayingPieceO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/problems/TicTacToe/PlayingPieceX.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/strategy_pattern/DriveStrategy.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/strategy_pattern/NormalStrategy.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/strategy_pattern/NormalVehicle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/strategy_pattern/OffRoadVehicle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/strategy_pattern/OffroadStrategy.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/strategy_pattern/SportsVehicle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/strategy_pattern/StrategyMain.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/systemdesign/systemdesign/strategy_pattern/Vehicle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/systemdesign/systemdesign/SystemdesignApplicationTests.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MKzuyNe4Hmr8UjLMoHKCic953f" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Interview/systemdesign/systemdesign&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="dfe02f59-68b5-4f41-badf-4a8bb9969538" name="Changes" comment="" />
+      <created>1795114273894</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795114273894</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
